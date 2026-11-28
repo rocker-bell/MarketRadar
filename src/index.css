@@ -9,7 +9,7 @@ body, html {
   min-height: 100vh;
   background-color: #07090e;
   overflow-x: hidden;
-  border: 1px dashed red;
+  /* border: 1px dashed red; */
   /* padding: 5px 5px; */
 }
 

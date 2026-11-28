@@ -114,7 +114,7 @@ const SignalDesk: React.FC<SignalDeskProps> = ({
                   <span className="V2_greenDot"></span>
                   <span>LIVE MARKET INTELLIGENCE</span>
                 </div>
-                <h1 className="V2_mainTitle">Signal desk</h1>
+                <h1 className="V2_mainTitle">MarketRadar Signal desk</h1>
               </div>
 
               <div className="V2_headerActions">
